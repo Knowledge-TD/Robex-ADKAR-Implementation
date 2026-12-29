@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-UJtL4bvxhXIn3TSEs0UJ+fPmbGr28X1Nkd9/BIThngQ='; style-src 'sha256-HE5J6/nPQMSU4ltBOKYC/W4UQwdFnerhwlKjx3o0k8g='; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; font-src 'none'; frame-src 'none'; media-src 'none'; worker-src 'none'; manifest-src 'none'">
+<title>روبكس | من التبنّي إلى روافع التغيير</title>
+<style>:root{--navy:#102740;--navy2:#193d60;--orange:#e87931;--orange-dark:#a84615;--bg:#f4f6f8;--white:#fff;--muted:#637487;--border:#dbe3eb;--green:#19734c;--red:#a92d36;--shadow:0 8px 28px #1027400e;--radius:16px;--accent:#286b90}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--navy);font-family:Tahoma,"Arial",sans-serif;line-height:1.65}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.46}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #f3a45f;outline-offset:3px}a{color:inherit}.top{background:var(--navy);color:white;display:flex;align-items:center;gap:22px;justify-content:space-between;min-height:80px;padding:12px clamp(14px,3vw,46px);position:sticky;top:0;z-index:10;box-shadow:0 4px 22px #10274026}.brand{display:flex;align-items:center;gap:11px;min-width:165px}.brandmark{width:43px;height:43px;display:grid;place-items:center;background:var(--orange);color:var(--navy);font:bold 28px Georgia,sans-serif;border-radius:12px;box-shadow:inset 0 -4px 0 #0001}.brand strong{font-size:19px;display:block;line-height:1.1}.brand span:not(.brandmark){font-size:11px;color:#c1d1e1;display:block;margin-top:3px}.top nav{display:flex;gap:6px;justify-content:center}.nav{color:#d7e4ee;background:transparent;border:1px solid transparent;padding:10px 18px;border-radius:10px;font-weight:bold;white-space:nowrap}.nav.active{color:#fff;background:#ffffff17;border-color:#ffffff2d;box-shadow:inset 0 -3px var(--orange)}.tools{display:flex;gap:8px;align-items:center}.soft,.iconbtn,.button,.outline,.primary,.danger{border:1px solid var(--border);background:#fff;color:var(--navy);padding:10px 15px;border-radius:10px;font-weight:bold;transition:background .15s,border-color .15s;white-space:nowrap}.top .soft,.top .iconbtn{background:#ffffff0d;border-color:#ffffff30;color:white}.iconbtn{width:40px;height:40px;padding:0;display:grid;place-items:center;font-size:22px}.primary{background:var(--orange);border-color:var(--orange);color:#142b40}.primary:hover{background:#f18b4d}.outline:hover,.button:hover,.soft:hover{background:#edf3f8}.top .soft:hover,.top .iconbtn:hover{background:#ffffff24}.danger{background:#a92d36;color:#fff;border-color:#a92d36}.small{padding:6px 10px;font-size:12px}.textbtn{background:none;border:0;color:var(--orange-dark);text-decoration:underline;font-size:13px;padding:5px}.muted{color:var(--muted)}.mini{font-size:12px}.num{direction:ltr;display:inline-block;font-weight:700;font-size:12px;padding:2px 7px;border-radius:6px;background:#e7edf3;color:var(--navy);font-variant-numeric:tabular-nums;min-width:35px;text-align:center;flex-shrink:0}
+main{max-width:1740px;margin:0 auto;min-height:calc(100vh - 140px);padding:26px clamp(14px,3vw,46px) 34px}.hero{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:20px}.hero h1{font-size:clamp(23px,3vw,34px);line-height:1.3;margin:0 0 6px;letter-spacing:-.5px}.hero p{margin:0;max-width:800px;color:var(--muted);font-size:14px}.tag{display:inline-block;background:#fff0e5;color:#944111;padding:5px 12px;border-radius:100px;font-size:12px;font-weight:700;white-space:nowrap}.panel{background:white;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;margin-bottom:16px}.panel h2,.panel h3{margin:0 0 10px;font-size:20px}.panel p{margin:0 0 12px}.initiative-help{margin-bottom:20px}.choice-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.choice{display:flex;flex-direction:column;align-items:flex-start;text-align:right;gap:8px;border:1px solid var(--border);border-radius:14px;background:#fff;padding:20px;color:var(--navy);min-height:168px;position:relative}.choice:hover{border-color:var(--orange);background:#fffaf5}.choice.selected{border:2px solid var(--orange);background:#fff7ef}.choice .room{font-size:12px;font-weight:bold;color:var(--orange-dark)}.choice strong{font-size:18px;line-height:1.55}.choice small{font-size:13px;color:var(--muted);line-height:1.65}.actions{display:flex;justify-content:flex-end;align-items:center;gap:9px;flex-wrap:wrap;margin-top:15px}.actions.split{justify-content:space-between}.initiative{background:#e8eef5;border:1px solid #d1deeb;border-radius:14px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.initiative strong{display:block;font-size:17px}.initiative small{color:#4c6278}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}.step{border:1px solid var(--border);border-radius:10px;padding:10px 12px;background:white;text-align:right;color:var(--muted);display:flex;align-items:center;gap:9px}.step b{background:#e6edf4;border-radius:50%;width:27px;height:27px;display:grid;place-items:center;font-size:13px;color:var(--navy);flex:none}.step.active{border-color:var(--orange);background:#fff7ed;color:var(--navy);font-weight:bold}.step.active b{background:var(--orange);color:var(--navy)}.step.done b{background:#d9f1e5;color:var(--green)}.tablewrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px}.formtable{width:100%;border-collapse:collapse;min-width:660px}.formtable th{background:#eaf0f6;color:var(--navy);padding:12px;text-align:right;font-size:13px}.formtable td{padding:9px;border-bottom:1px solid var(--border);vertical-align:top}.formtable tbody tr:last-child td{border-bottom:0}.formtable .index{width:35px;text-align:center;padding-top:17px;color:var(--muted)}textarea,input[type=text],select,input[type=search]{border:1px solid #cad5df;border-radius:9px;background:#fff;color:var(--navy);width:100%;padding:9px 10px;min-height:40px}textarea{resize:vertical;min-height:72px}.formtable textarea{min-height:80px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:block;margin-bottom:12px}.field>span{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.focus-card{border:1px solid var(--border);border-radius:13px;padding:16px;background:#fafbfd}.focus-card h3{font-size:17px;border-bottom:1px solid var(--border);padding-bottom:9px}
+.workspace{display:grid;grid-template-columns:minmax(245px,28%) minmax(0,1fr);gap:14px;align-items:start}.bank{border:1px solid var(--border);background:#fff;border-radius:14px;padding:12px;box-shadow:var(--shadow);position:sticky;top:92px}.bank-head{display:flex;justify-content:space-between;align-items:center;gap:7px;margin-bottom:9px}.bank-head h3{margin:0;font-size:16px}.bank-list{display:grid;gap:7px;max-height:64vh;overflow:auto;overscroll-behavior:contain;padding:4px 3px 4px 5px;scrollbar-width:thin}.carditem{border:1px solid #d5dfe9;background:#f8fafc;border-radius:10px;padding:10px 9px;display:flex;align-items:flex-start;gap:8px;font-size:13px;line-height:1.62;color:var(--navy);cursor:grab;text-align:right;position:relative;word-break:break-word}.carditem:hover{border-color:#9aafc1;background:#f0f5fa}.carditem.selected{border:2px solid var(--orange);background:#fff4e7;box-shadow:0 0 0 2px #f4a15c20}.carditem .cardtext{flex:1}.carditem[aria-disabled=true]{cursor:default}.bank-list .carditem{min-height:54px}.bank-hint{padding:8px 0 0;color:var(--muted);font-size:11px}.selection{background:#fff3e8;border:1px solid #facb9c;color:#7b3d12;padding:7px 12px;border-radius:10px;font-size:12px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:9px}.selection strong{font-size:13px}.selection[hidden]{display:none}.matrix{display:grid;grid-template-columns:minmax(120px,0.7fr) minmax(0,1.3fr) minmax(0,1.3fr);gap:7px;align-items:stretch}.matrix-head{border-radius:9px;padding:11px;background:var(--navy);color:#fff;font-weight:bold;text-align:center;overflow-wrap:anywhere;min-width:0}.stage{background:#e5edf5;border-radius:9px;padding:11px;display:flex;flex-direction:column;justify-content:flex-start;gap:5px}.stage b{font-size:15px}.stage .english{font-size:11px;color:#4f647c;direction:ltr;text-align:right}.stage p{margin:0;font-size:12px;line-height:1.5;color:#4e6176}.drop{border:1.5px dashed #aabccc;min-height:108px;padding:8px;border-radius:9px;background:#f8fafc;display:flex;flex-direction:column;gap:7px;min-width:0;position:relative;transition:background .15s,border .15s}.drop.filled{border-style:solid;background:#fff}.drop.dragover,.drop.place-ready:hover{border-color:var(--orange);background:#fff0df}.drop.place-ready{cursor:copy}.empty{color:#8899a9;font-size:12px;display:grid;place-items:center;text-align:center;min-height:68px;flex:1}.placed{border:1px solid #d6e0e9;border-radius:9px;background:white;padding:8px;box-shadow:0 2px 5px #152d4510;font-size:12px;line-height:1.58;word-break:break-word;cursor:grab}.placed .cardline{display:flex;align-items:flex-start;gap:6px}.placed .cardline>span:last-child{flex:1}.placed .cardopts{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap;margin-top:7px}.placed .cardopts button{background:#edf2f7;border:0;color:#40566d;border-radius:6px;font-size:11px;padding:3px 6px}.placed .cardopts button.remove{color:var(--red)}.notebox{border-right:3px solid #e98a48;background:#fff8ef;color:#744625;border-radius:5px;padding:5px 7px;font-size:12px;margin-top:5px;white-space:pre-wrap}.board-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:9px}.board-title h2{margin:0;font-size:17px}.progress{width:100%;height:7px;background:#dce5ed;border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:var(--orange);transition:width .18s}.progress-label{font-size:12px;color:var(--muted);font-weight:bold;margin-bottom:5px}.lever-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.lever-group{border:1px solid var(--border);background:#eaf2f8;padding:10px;border-radius:14px;min-width:0}.lever-group.sub{background:#fff1e7;border-color:#f0d2bc}.lever-group h3{font-size:16px;margin:0 0 10px}.lever-group h3 small{display:block;font-size:11px;font-weight:normal;color:var(--muted);direction:ltr;text-align:right}.lever-zone{background:#fff;border:1.5px dashed #aabccc;border-radius:10px;padding:9px;margin-bottom:9px;min-height:110px;min-width:0}.lever-zone:last-child{margin-bottom:0}.lever-zone.filled{border-style:solid}.lever-zone.place-ready:hover,.lever-zone.dragover{border-color:var(--orange);background:#fff4df}.lever-zone.place-ready{cursor:copy}.lever-title{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px;font-weight:bold;font-size:15px}.lever-title small{display:block;font-weight:normal;color:var(--muted);font-size:11px;line-height:1.3;direction:ltr;text-align:right}.lever-zone .placed{margin-top:6px}.lever-zone .empty{min-height:39px}.count{min-width:28px;text-align:center;border-radius:100px;background:#e9eef4;font-size:12px;padding:2px 7px;color:#425a70}.result{border-right:5px solid var(--green)}.result-row{display:flex;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid var(--border);font-size:13px}.result-row:last-child{border-bottom:0}.result-row .cardtext{flex:1}.result-row .mark{font-weight:bold;flex:none}.ok{color:var(--green)}.wrong{color:var(--red)}.score{font-size:36px;color:var(--green);font-weight:bold;line-height:1.3}.scorebar{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.note{border-right:4px solid var(--orange);background:#fff6eb;border-radius:10px;padding:12px 15px;font-size:13px;margin:12px 0}.summary-cell{border:1px solid var(--border);background:#fff;border-radius:9px;padding:9px;min-width:0;font-size:13px;overflow-wrap:anywhere}.summary-cell .placed{cursor:default;box-shadow:none}.summary-cell .placed+.placed{margin-top:5px}.summary-cell .empty{min-height:45px}.summary-title{font-size:15px;margin:0 0 8px}.barrow{display:grid;grid-template-columns:110px 1fr 30px;align-items:center;gap:9px;margin:9px 0;font-size:13px}.bartrack{height:11px;background:#edf0f5;border-radius:20px;overflow:hidden}.barfill{background:#3b6c8e;height:100%;border-radius:20px}.good-note{color:var(--green);font-weight:bold}.blank{color:var(--muted);font-style:italic}.totals{display:flex;flex-wrap:wrap;gap:9px;margin:10px 0}.pill{background:#edf2f7;padding:5px 10px;border-radius:100px;font-size:12px}
+footer{padding:13px clamp(14px,3vw,46px);border-top:1px solid var(--border);display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}dialog{border:0;border-radius:17px;box-shadow:0 16px 70px #0003;padding:22px;max-width:min(800px,94vw);width:100%;max-height:90vh;overflow:auto;color:var(--navy)}dialog::backdrop{background:#1027408c}.modal-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:14px}.modal-head h2{font-size:22px;margin:0}#toast{position:fixed;bottom:20px;left:20px;z-index:30;color:white;background:var(--navy);padding:10px 15px;border-radius:10px;box-shadow:var(--shadow);max-width:calc(100vw - 40px);opacity:0;pointer-events:none;transition:opacity .2s}#toast.show{opacity:1}.printOnly{display:none}.error{color:var(--red);font-size:13px;margin-top:7px}
+@media(max-width:980px){.top{gap:12px;padding:11px 14px}.brand{min-width:120px}.top .nav{padding:8px 10px;font-size:13px}.tools .soft{font-size:12px;padding:8px}.workspace{grid-template-columns:minmax(205px,30%) minmax(0,1fr)}.matrix{grid-template-columns:minmax(88px,.65fr) repeat(2,minmax(0,1.25fr))}.stage{padding:8px}.stage p{font-size:11px}.choice{padding:14px}.choice strong{font-size:16px}}
+@media(max-width:700px){.top{position:relative;flex-wrap:wrap;gap:10px;justify-content:space-between}.top nav{order:3;width:100%;justify-content:stretch}.top .nav{flex:1}.brandmark{height:36px;width:36px}.brand strong{font-size:17px}.brand span:not(.brandmark){font-size:10px}.tools .soft{font-size:12px}.hero{align-items:flex-start;flex-direction:column;margin-bottom:15px;gap:8px}main{padding:18px 10px}.panel{padding:13px}.choice-grid,.form-grid,.review-grid{grid-template-columns:1fr}.choice{min-height:0}.initiative{align-items:flex-start;padding:10px;gap:6px}.initiative strong{font-size:14px}.initiative small{font-size:11px}.initiative .button{padding:5px 9px;font-size:12px}.steps{gap:5px}.step{font-size:10px;gap:4px;padding:6px;flex-direction:column;text-align:center;justify-content:center}.step b{width:23px;height:23px;font-size:11px}.workspace{grid-template-columns:1fr}.bank{position:relative;top:0}.bank-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:230px}.bank-list .carditem{font-size:11px;padding:7px 6px;gap:5px}.bank .num{min-width:26px;font-size:10px;padding:2px 5px}.matrix{grid-template-columns:minmax(75px,.65fr) repeat(2,minmax(0,1.2fr));gap:4px}.matrix-head{font-size:12px;padding:8px 4px}.stage{padding:6px;gap:2px}.stage b{font-size:12px}.stage .english{font-size:10px}.stage p{font-size:10px}.drop{padding:4px;min-height:90px}.placed{padding:5px;font-size:11px}.placed .num{font-size:10px;min-width:25px;padding:1px 4px}.placed .cardline{gap:4px;display:block}.placed .cardline .num{margin-left:4px}.placed .cardopts{gap:3px}.placed .cardopts button{font-size:10px;padding:4px}.lever-groups{gap:7px}.lever-group{padding:7px}.lever-group h3{font-size:13px}.lever-title{font-size:12px}.lever-title small{font-size:10px}.lever-zone{padding:6px;min-height:85px}.board-title h2{font-size:15px}.selection{position:sticky;top:0;z-index:5;box-shadow:0 4px 10px #0001}.tag{font-size:11px}.actions{justify-content:stretch}.actions button{flex:1;white-space:normal;font-size:13px}.actions.split{justify-content:space-between}.result-row{flex-wrap:wrap}.result-row .cardtext{min-width:70%}.formtable{min-width:0}.formtable thead{display:none}.formtable,.formtable tbody,.formtable tr,.formtable td{display:block}.formtable tr{border-bottom:2px solid var(--border);padding:8px}.formtable tr:last-child{border:0}.formtable td{border:0;padding:5px}.formtable td[data-label]::before{content:attr(data-label);display:block;font-weight:bold;font-size:12px;margin-bottom:4px}.formtable .index{width:auto;text-align:right;padding-top:3px;font-weight:bold}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}@media print{body{background:#fff;color:#000;font-size:11px}.top,footer,dialog,#toast,.noPrint,.steps,.actions,.bank,.selection,.cardopts,.button,.primary,.outline,.textbtn{display:none!important}main{padding:0;margin:0;max-width:none;min-height:0}.panel{box-shadow:none;border:1px solid #ccc;break-inside:auto}.hero h1{font-size:20px}.matrix{gap:4px;grid-template-columns:120px 1fr 1fr}.matrix-head,.stage{background:#edf0f4!important;color:#000!important;print-color-adjust:exact}.summary-cell,.stage,.placed{break-inside:avoid}.workspace{display:block}.printOnly{display:block}.lever-group{break-inside:auto}.result-row{break-inside:avoid}.noPrint{display:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="brand"><span class="brandmark">R</span><div><strong>روبكس</strong><span>مختبر إدارة التغيير</span></div></div>
+ <nav aria-label="التنقل الرئيسي"><button data-page="adkar" class="nav active">تطبيق ADKAR</button><button data-page="levers" class="nav">روافع التغيير</button></nav>
+ <div class="tools"><button id="brief" class="soft">موجز الحالة</button><button id="reset" class="iconbtn" aria-label="إعادة بدء النشاط" title="إعادة بدء النشاط">↻</button></div>
+</header>
+<main id="app"></main>
+<footer><span id="saveStatus" role="status"></span><span>روبكس • أنشطة التغيير</span></footer>
+<dialog id="dialog"><div class="modal-head"><h2 id="modalTitle"></h2><button id="closeDialog" class="iconbtn" aria-label="إغلاق">×</button></div><div id="modalContent"></div><div id="modalActions" class="actions"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>'use strict';
+const SOURCE={"cards":[{"id":1,"text":"عقد لقاء عام لشرح أسباب التغيير وفوائده، وتخصيص كلمة للإدارة العليا لتوضيح الحقائق والرد على شائعات فقدان الوظائف.","key":["cred","comm"]},{"id":2,"text":"إرسال بريد إلكتروني توضيحي للموظفين يتضمن أسباب التغيير والجدول الزمني للتنفيذ.","key":["comm"]},{"id":3,"text":"استخدام النشرة الشهرية لنشر تحديثات التغيير وعرض النتائج التي تحققت.","key":["comm"]},{"id":4,"text":"استخدام الشبكة الداخلية لنشر المستجدات والمواعيد والبدائل المتاحة.","key":["comm"]},{"id":5,"text":"استخدام شاشة قاعة الطعام ولوحات الإعلانات لإيصال الرسائل والتحديثات إلى الفئات المعنية.","key":["comm"]},{"id":6,"text":"عرض الخطة والتكلفة على الإدارة العليا لاعتماد الموارد، وإحاطة كبار المديرين والمديرين المساعدين بالجدول الزمني ودورهم في التنفيذ والتواصل.","key":["politic"]},{"id":7,"text":"عقد اجتماعات مع الإدارات والموظفين لشرح التغيير والاستماع إلى مخاوفهم ومناقشة أثره عليهم.","key":["comm"]},{"id":8,"text":"جمع مقترحات الموظفين قبل التنفيذ من خلال استطلاع، وتحليل الردود وإدراج المقترحات القابلة للتطبيق في الخطة.","key":["politic"]},{"id":9,"text":"تدريب ممثلي الموظفين في الأقسام على شرح فوائد التغيير لزملائهم، وجمع الملاحظات ونقلها أثناء التنفيذ.","key":["train"]},{"id":10,"text":"عقد لقاءات مع الموظفين الذين يستمر اعتراضهم لفهم الأسباب ومناقشة البدائل، ومعالجة الحالات الفردية على انفراد، وإعادة توضيح ما تتوقعه الشركة من الموظفين عند التنفيذ.","key":["politic"]},{"id":11,"text":"صرف بدل وجبات للموظفين بتكلفة أقل من تكلفة دعم المطبخ الحالي.","key":["tech"]},{"id":12,"text":"التعاقد مع شركة خارجية لتوريد وجبات للموظفين.","key":["tech"]},{"id":13,"text":"الاتفاق مع عدة مطاعم قريبة على تقديم وجبات بأسعار مخفّضة للموظفين مقابل حجم الطلبات.","key":["tech"]},{"id":14,"text":"إعفاء مورد الوجبات من إيجار موقع قريب من مقر العمل مقابل تقديم أسعار مخفّضة للموظفين.","key":["tech"]},{"id":15,"text":"تعيين موظفَين لتولّي أعمال النظافة وإحضار طلبات الغداء للموظفين.","key":["tech"]},{"id":16,"text":"مراجعة سابقة أعمال مقدمي خدمة الحضانة ومؤهلات العاملين المقترحين، وعرض هذه المعلومات على الموظفين قبل اختيار مقدم الخدمة.","key":["cred"]},{"id":17,"text":"تجهيز الحضانة بعزل صوتي ومساحة للأنشطة الترفيهية، وتوفير إشراف مناسب على الأطفال.","key":["tech"]},{"id":18,"text":"إشراك الموظفين في اختيار مقدم الخدمة، وطرح خيارات لساعات عمل الحضانة للتصويت، بما فيها إمكانية التمديد بالاتفاق المسبق.","key":["politic"]},{"id":19,"text":"دعم تكلفة الحضانة للموظفين المستفيدين منها، ودراسة صرف بدل لمن لن يستخدمها.","key":["tech"]},{"id":20,"text":"تنظيم عروض تعريفية بالحضانة للموظفين بعد تجهيزها.","key":["comm"]},{"id":21,"text":"تطبيق رسوم المواقف تدريجياً، بدءاً من جنيه إسترليني واحد، ثم جنيهين، ثم ثلاثة جنيهات.","key":["tech"]},{"id":22,"text":"تقسيم رسوم المواقف إلى شرائح لتخفيف العبء المالي على الموظفين.","key":["tech"]},{"id":23,"text":"تقديم غسلتين مجانيتين للسيارة كميزة إضافية للموظفين الذين يدفعون رسوم المواقف.","key":["tech"]},{"id":24,"text":"توفير أتوبيسات جماعية للموظفين أو شاتل يربط محطة القطار بمقر العمل.","key":["tech"]},{"id":25,"text":"تخفيف تكلفة الانتقال بصرف بدل انتقال، أو توفير اشتراكات مدعومة للحافلات والقطارات، أو اشتراكات مجانية لفترة محددة.","key":["tech"]},{"id":26,"text":"مشاركة المديرين وممثلي الموظفين في ممارسة السلوك الجديد بانتظام أمام الزملاء، مثل استخدام وسيلة نقل بديلة في أيام محددة من الأسبوع.","key":["culture"]},{"id":27,"text":"الاتفاق داخل الأقسام على عادة جماعية تدعم التغيير، مثل تنظيم مجموعات للانتقال المشترك، ومراجعة ما يساعد الزملاء على الاستمرار فيها.","key":["culture"]},{"id":28,"text":"تنظيم تدريب عملي قصير يمارس فيه الموظفون خطوات استخدام الخدمة الجديدة، مثل طلب وجبة من المورد أو التسجيل في الحضانة، مع تصحيح الأخطاء أثناء التجربة.","key":["train"]}],"initiatives":[{"title":"خفض النفقات من خلال إغلاق المطبخ وإيقاف خدمة الوجبات","goal":"تقليل تكاليف تشغيل المطبخ ودعم الوجبات."},{"title":"دعم إنتاجية الموظفين من خلال إنشاء حضانة للأطفال","goal":"تسهيل ترتيبات رعاية الأطفال والحد من الغياب المرتبط بها."},{"title":"دعم الاستدامة البيئية من خلال فرض رسوم على مواقف السيارات","goal":"تشجيع استخدام بدائل للسيارة وتقليل الازدحام والانبعاثات."}]};
+const stages=[
+ ['A','الوعي','Awareness','ما الذي تحتاج هذه الفئة إلى فهمه عن التغيير وأسبابه؟'],
+ ['D','الرغبة','Desire','ما الذي قد يشجّع هذه الفئة على المشاركة أو التبنّي؟'],
+ ['K','المعرفة','Knowledge','ما الذي تحتاج هذه الفئة إلى معرفة كيفية القيام به؟'],
+ ['A','القدرة','Ability','ما الذي يمكّن هذه الفئة من القيام به فعلياً؟'],
+ ['R','التعزيز','Reinforcement','ما الذي يساعد هذه الفئة على الاستمرار بعد التطبيق؟']
+];
+const leverDefs=[
+ {id:'cred',ar:'المصداقية',en:'Credibility',desc:'بناء الثقة في مصدر التغيير ومصداقية المعلومات.'},
+ {id:'comm',ar:'التواصل',en:'Communication',desc:'إيصال المعلومات، وشرح المستجدات، والاستماع.'},
+ {id:'train',ar:'التدريب',en:'Training',desc:'تطوير المهارات من خلال التدريب والممارسة.'},
+ {id:'tech',ar:'الفنية',en:'Technical',desc:'تغيير الخدمات والأدوات والموارد والإجراءات والحوافز المتاحة فعليًا.'},
+ {id:'culture',ar:'الثقافية',en:'Cultural',desc:'تغيير العادات والسلوكيات والمعايير المشتركة.'},
+ {id:'politic',ar:'السياسية',en:'Political',desc:'التأثير في القرارات والموارد ومشاركة أصحاب المصلحة.'}
+];
+const STORAGE='robex-adkar-levers-2026-v1';
+const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n};
+const add=(p,...nodes)=>{for(const n of nodes)if(n)p.append(n);return p};
+const btn=(txt,cls,fn)=>{const b=el('button',cls,txt);b.type='button';if(fn)b.addEventListener('click',fn);return b};
+const str=(x,n=1200)=>typeof x==='string'?x.slice(0,n):'';
+const arr=x=>Array.isArray(x)?x:[];
+const blankGroup=()=>({name:'',impact:'',barrier:''});
+const newState=()=>({initiative:null,step:0,page:'adkar',groups:Array.from({length:4},blankGroup),focus:[{index:null,reason:'',behavior:''},{index:null,reason:'',behavior:''}],matrix:{},custom:[],nextCustom:1,discussion:{common:'',difference:'',gap:''},sort:{},submitted:false,reflection:{lever:'',barrier:'',action:''}});
+const validSource=new Set(SOURCE.cards.map(c=>String(c.id)));
+function clean(raw){
+ const s=newState();if(!raw||typeof raw!=='object')return s;
+ s.initiative=[0,1,2].includes(raw.initiative)?raw.initiative:null;
+ s.step=[0,1,2,3,4].includes(raw.step)?raw.step:0;
+ s.page=raw.page==='levers'?'levers':'adkar';
+ s.groups=s.groups.map((_,i)=>{let g=arr(raw.groups)[i]||{};return {name:str(g.name,160),impact:str(g.impact),barrier:str(g.barrier)}});
+ s.focus=s.focus.map((_,i)=>{let f=arr(raw.focus)[i]||{};return {index:[0,1,2,3].includes(f.index)?f.index:null,reason:str(f.reason),behavior:str(f.behavior)}});
+ if(s.focus[0].index===s.focus[1].index)s.focus[1].index=null;
+ let seen=new Set();s.custom=arr(raw.custom).slice(0,40).filter(c=>c&&/^c[1-9][0-9]{0,5}$/.test(c.id)&&str(c.text,700).trim()&&!seen.has(c.id)&&seen.add(c.id)).map(c=>({id:c.id,text:str(c.text,700)}));
+ s.nextCustom=Math.max(1,...s.custom.map(c=>Number(c.id.slice(1))+1));
+ const allowed=new Set([...validSource,...s.custom.map(c=>c.id)]);
+ for(let gi=0;gi<4;gi++)for(let j=0;j<5;j++){const k=gi+':'+j;let used=new Set();s.matrix[k]=arr(raw.matrix?.[k]).slice(0,65).filter(c=>c&&allowed.has(String(c.id))&&Number(c.id)!==26&&Number(c.id)!==27&&Number(c.id)!==28&&!used.has(String(c.id))&&used.add(String(c.id))).map(c=>({id:String(c.id),note:str(c.note,700)}))}
+ for(const k of Object.keys(s.discussion))s.discussion[k]=str(raw.discussion?.[k]);
+ for(const c of SOURCE.cards){const v=raw.sort?.[c.id];if(leverDefs.some(l=>l.id===v))s.sort[c.id]=v}
+ s.submitted=raw.submitted===true&&Object.keys(s.sort).length===28;
+ for(const k of Object.keys(s.reflection))s.reflection[k]=str(raw.reflection?.[k]);
+ if(s.initiative===null)s.step=0;
+ return s;
+}
+let state=newState(),storageOK=true,selected=null,dragging=null,searchTerm='',toastTimer;
+try{state=clean(JSON.parse(localStorage.getItem(STORAGE)||'null'))}catch(e){storageOK=false}
+function save(){
+ try{localStorage.setItem(STORAGE,JSON.stringify(state));storageOK=true}catch(e){storageOK=false}
+ document.getElementById('saveStatus').textContent=storageOK?'● الحفظ التلقائي على هذا الجهاز':'لم يتم الحفظ على الجهاز — قد تضيع الإجابات عند إغلاق الصفحة';
+}
+function notify(msg){let t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2600)}
+const app=document.getElementById('app');
+const dialog=document.getElementById('dialog');
+function modal(title,content,actions=[]){
+ document.getElementById('modalTitle').textContent=title;
+ const c=document.getElementById('modalContent');c.replaceChildren(typeof content==='string'?el('p','',content):content);
+ const a=document.getElementById('modalActions');a.replaceChildren(...actions);dialog.showModal()
+}
+const close=()=>dialog.close();
+document.getElementById('closeDialog').onclick=close;
+function confirmModal(title,message,action,destructive=false){modal(title,message,[btn('إلغاء','outline',close),btn('تأكيد',destructive?'danger':'primary',()=>{close();action()})])}
+function field(label,value,placeholder,onInput,area=true,max=1200){
+ let wrap=el('label','field',undefined),labelNode=el('span','',label),input=el(area?'textarea':'input');
+ if(!area)input.type='text';input.value=value;input.placeholder=placeholder||'';input.maxLength=max;
+ input.addEventListener('input',()=>{onInput(input.value);save()});add(wrap,labelNode,input);return wrap
+}
+function heading(title,desc,time){let h=el('div','hero');let d=el('div');add(d,el('h1','',title),desc?el('p','',desc):null);add(h,d,time?el('span','tag',time):null);return h}
+function panel(){return el('section','panel')}
+function actions(...items){return add(el('div','actions'),...items)}
+function getCard(id){return SOURCE.cards.find(c=>String(c.id)===String(id))||state.custom.find(c=>c.id===id)}
+const labelId=id=>String(id).startsWith('c')?'إضافي '+id.slice(1):String(id).padStart(2,'0');
+const getLever=id=>leverDefs.find(l=>l.id===id);
+const cell=(g,s)=>g+':'+s;
+const getCell=k=>state.matrix[k]||(state.matrix[k]=[]);
+const isCompleteGroup=g=>g.name.trim()&&g.impact.trim()&&g.barrier.trim();
+function validQ1(){let used=state.groups.filter(g=>g.name.trim()||g.impact.trim()||g.barrier.trim());return used.length>=3&&used.every(isCompleteGroup)&&new Set(used.map(g=>g.name.trim().toLowerCase())).size===used.length}
+function validQ2(){return state.focus.every(f=>f.index!==null&&isCompleteGroup(state.groups[f.index])&&f.reason.trim()&&f.behavior.trim())&&state.focus[0].index!==state.focus[1].index}
+function navigate(page,step){state.page=page;if(step!==undefined)state.step=step;selected=null;searchTerm='';save();render();window.scrollTo({top:0,behavior:'auto'})}
+function toStep(step){
+ if(state.initiative===null){navigate('adkar',0);return}
+ if(step>=2&&!validQ1()){notify('أكمل بيانات ثلاث أو أربع فئات مختلفة أولًا.');navigate('adkar',1);return}
+ if(step>=3&&!validQ2()){notify('اختر فئتين مختلفتين وأكمل سبب الاختيار والسلوك المطلوب.');navigate('adkar',2);return}
+ navigate('adkar',step)
+}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.page)));
+document.getElementById('reset').onclick=()=>confirmModal('إعادة بدء النشاط؟','سيتم حذف جميع إجابات هذا الفريق والبطاقات الإضافية والتصنيفات المحفوظة على هذا الجهاز.',()=>{state=newState();selected=null;searchTerm='';save();render();notify('تمت إعادة البدء.');window.scrollTo(0,0)},true);
+document.getElementById('brief').onclick=()=>{
+ let content=el('div');add(content,el('p','','بعد الجولة الأولى من نشاط إدخال التغيير في روبكس، يعمل كل فريق على مبادرة واحدة ويحلل احتياجات الموظفين المتأثرين بها. الهدف هو بناء خطة تساعدهم على تبنّي التغيير ثم تحليل طبيعة الإجراءات التي اختاروها.'));
+ SOURCE.initiatives.forEach((x,i)=>{const p=el('div','focus-card');add(p,el('h3','',x.title),el('p','',x.goal));content.append(p)});
+ add(content,el('p','mini muted','موجز للمبادرات الواردة في دليل النشاط. ارجعوا إلى حالة روبكس الأصلية ومخرجات الجولة الأولى عند الحاجة.'));
+ modal('موجز حالة روبكس',content,[btn('إغلاق','primary',close)])
+};
+function initiativeScreen(){
+ add(app,heading('تطبيق نموذج ADKAR','اختاروا المبادرة المخصصة لغرفتكم. ستعملون على تحديد الفئات المتأثرة وبناء خطة تبنّي مناسبة لفئتين.','تقديم النشاط • 10 دقائق'));
+ let p=panel();add(p,el('h2','','اختيار المبادرة'),el('p','muted','لكل غرفة عمل مبادرة واحدة.'),add(el('div','choice-grid'),...SOURCE.initiatives.map((x,i)=>{
+ let b=btn('', 'choice'+(state.initiative===i?' selected':''),()=>{let action=()=>{state.initiative=i;state.step=1;save();render();window.scrollTo(0,0)};
+ if(state.initiative!==null&&state.initiative!==i&&state.groups.some(g=>g.name||g.impact||g.barrier)){confirmModal('تغيير المبادرة؟','سيتم حذف بيانات ومصفوفة ADKAR الحالية عند تغيير المبادرة.',()=>{const old=state;state=newState();state.sort=old.sort;state.submitted=old.submitted;action()},true)}else action()
+ });add(b,el('span','room','الغرفة '+['الأولى','الثانية','الثالثة'][i]),el('strong','',x.title),el('small','',x.goal),el('span','tag','اختيار المبادرة'));return b
+ })));add(app,p)
+}
+function initiativeHeader(){
+ let x=SOURCE.initiatives[state.initiative];if(!x)return null;let a=el('div','initiative');let d=el('div');add(d,el('strong','',x.title),el('small','',x.goal));add(a,d,btn('تغيير المبادرة','button small noPrint',()=>navigate('adkar',0)));return a
+}
+function stepper(){
+ let steps=el('div','steps noPrint');['الفئات المتأثرة','اختيار الفئتين','مصفوفة ADKAR','العرض والمناقشة'].forEach((t,i)=>{
+ let b=btn('','step'+(state.step===i+1?' active':state.step>i+1?' done':''),()=>toStep(i+1));add(b,el('b','',String(i+1)),el('span','',t));steps.append(b)
+ });return steps
+}
+function q1(){
+ let p=panel();add(p,el('h2','','من سيتأثر بالمبادرة؟'),el('p','muted','حددوا ثلاث أو أربع فئات من الموظفين المتأثرين بالمبادرة. اكتبوا أمام كل فئة ما الذي سيتغيّر بالنسبة لها، وما الاحتياج أو العائق الذي يميّزها عن باقي الفئات.'));
+ let table=el('table','formtable'),head=el('thead'),tr=el('tr');
+ ['','الفئة المتأثرة','ما الذي سيتغيّر بالنسبة لها؟','ما الاحتياج أو العائق الذي يميّزها؟'].forEach(t=>tr.append(el('th','',t)));head.append(tr);table.append(head);
+ const body=el('tbody');
+ state.groups.forEach((g,i)=>{let row=el('tr');row.append(el('td','index',String(i+1)+(i===3?' (اختياري)':'')));
+ ['name','impact','barrier'].forEach((key,j)=>{let td=el('td');td.dataset.label=['الفئة المتأثرة','ما الذي سيتغيّر؟','الاحتياج أو العائق'][j];let input=el(j===0?'input':'textarea');input.setAttribute('aria-label',td.dataset.label+' '+(i+1));if(j===0)input.type='text';input.value=g[key];input.maxLength=j===0?160:1200;input.placeholder=['اسم الفئة','وصف التغيير','الاحتياج أو العائق'][j];input.oninput=()=>{g[key]=input.value;save()};td.append(input);row.append(td)});body.append(row)
+ });table.append(body);p.append(add(el('div','tablewrap'),table));p.append(actions(btn('التالي: اختيار الفئتين','primary',()=>toStep(2))));return p
+}
+function q2(){
+ let p=panel();add(p,el('h2','','على أي فئتين سنركّز؟'),el('p','muted','اختاروا فئة أولى تحتاج إلى دعم واضح لتبنّي التغيير، وفئة ثانية يختلف عنها احتياج أو عائق مؤثر. اكتبوا سبب اختيار كل فئة، وحددوا المطلوب من كل واحدة عند تطبيق المبادرة.'));
+ let grid=el('div','form-grid');state.focus.forEach((f,i)=>{
+ let box=el('div','focus-card');box.append(el('h3','',i?'الفئة الثانية':'الفئة الأولى'));
+ let wrap=el('label','field');wrap.append(el('span','','اسم الفئة'));
+ let sel=el('select');let empty=el('option','','اختر الفئة');empty.value='';sel.append(empty);
+ state.groups.forEach((g,j)=>{if(isCompleteGroup(g)){let option=el('option','',g.name);option.value=String(j);option.disabled=state.focus[1-i].index===j;sel.append(option)}});
+ sel.value=f.index===null?'':String(f.index);sel.onchange=()=>{f.index=sel.value===''?null:Number(sel.value);f.reason='';f.behavior='';save();render()};
+ wrap.append(sel);box.append(wrap);
+ if(f.index!==null){let g=state.groups[f.index];let info=el('div','note');add(info,el('div','','التغيير: '+g.impact),el('div','','العائق / الاحتياج: '+g.barrier));box.append(info)}
+ add(box,field('لماذا اخترناها؟',f.reason,'اذكروا سبب اختيار الفئة',v=>f.reason=v),field('ما المطلوب منها عند تطبيق المبادرة؟',f.behavior,'صفوا السلوك أو الإجراء المطلوب',v=>f.behavior=v));grid.append(box)
+ });add(p,grid,actions(btn('السابق','outline',()=>toStep(1)),btn('التالي: بناء المصفوفة','primary',()=>toStep(3))));return p
+}
+function makeCard(id,mode){
+ const c=getCard(id);let card=el('div','carditem',undefined);card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label','بطاقة '+labelId(id)+' '+c.text);card.dataset.card=String(id);card.draggable=true;
+ add(card,el('span','num',labelId(id)),el('span','cardtext',c.text));
+ const pick=()=>{selected=selected?.id===String(id)&&selected?.from===null?null:{id:String(id),from:null,mode};updateSelection();};
+ card.onclick=pick;card.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick()}};
+ dragSource(card,{id:String(id),from:null,mode});return card
+}
+function dragSource(node,payload){
+ node.draggable=true;node.addEventListener('dragstart',e=>{dragging=payload;selected=payload;try{e.dataTransfer.setData('text/plain',payload.id);e.dataTransfer.effectAllowed=payload.from===null?'copy':'move'}catch{};updateSelection()});
+ node.addEventListener('dragend',()=>{dragging=null;document.querySelectorAll('.dragover').forEach(n=>n.classList.remove('dragover'))})
+}
+function placeTarget(zone,mode,dest){
+ zone.dataset.target=dest;zone.dataset.mode=mode;zone.tabIndex=0;zone.setAttribute('aria-label',mode==='adkar'?'منطقة إسقاط '+dest:'منطقة إسقاط '+getLever(dest)?.ar);
+ function drop(p){if(!p||p.mode!==mode)return; if(mode==='adkar')placeAD(p,dest);else placeLV(p,dest)}
+ zone.addEventListener('dragover',e=>{if(dragging?.mode===mode){e.preventDefault();zone.classList.add('dragover');e.dataTransfer.dropEffect=dragging.from===null?'copy':'move'}});
+ zone.addEventListener('dragleave',()=>zone.classList.remove('dragover'));
+ zone.addEventListener('drop',e=>{e.preventDefault();zone.classList.remove('dragover');drop(dragging);dragging=null});
+ zone.addEventListener('click',e=>{if(e.target.closest('button,.placed,.cardopts,textarea,input'))return;if(selected?.mode===mode)drop(selected)});
+ zone.addEventListener('keydown',e=>{if(e.target!==zone)return;if((e.key==='Enter'||e.key===' ')&&selected?.mode===mode){e.preventDefault();drop(selected)}})
+}
+function preserveRender(){
+ let sc=document.querySelector('.bank-list')?.scrollTop||0;render();let b=document.querySelector('.bank-list');if(b)b.scrollTop=sc
+}
+function placeAD(p,dest){
+ if(!getCard(p.id)||!/^([0-3]):[0-4]$/.test(dest))return;
+ if(p.from===dest){selected=null;updateSelection();return}
+ let list=getCell(dest);if(list.some(c=>c.id===p.id)){notify('هذه البطاقة موجودة بالفعل في هذه الخلية.');return}
+ let note='';
+ if(p.from&&/^([0-3]):[0-4]$/.test(p.from)){let source=getCell(p.from);let item=source.find(c=>c.id===p.id);if(!item)return;note=item.note;state.matrix[p.from]=source.filter(c=>c.id!==p.id)}
+ list.push({id:p.id,note});selected=null;save();preserveRender()
+}
+function placeLV(p,dest){
+ if(state.submitted||!validSource.has(String(p.id))||!getLever(dest))return;
+ state.sort[p.id]=dest;selected=null;save();preserveRender()
+}
+function updateSelection(){
+ document.querySelectorAll('.carditem,.placed').forEach(c=>{let active=selected&&c.dataset.card===selected.id&&(c.dataset.from||null)===selected.from;c.classList.toggle('selected',!!active);if(c.classList.contains('carditem'))c.setAttribute('aria-pressed',String(!!active))});
+ document.querySelectorAll('[data-target]').forEach(c=>c.classList.toggle('place-ready',!!selected&&c.dataset.mode===selected.mode));
+ const s=document.getElementById('selection');if(s){s.hidden=!selected;if(selected){s.firstChild.textContent='البطاقة '+labelId(selected.id)+' مختارة — اضغط على الخانة المناسبة أو اسحب البطاقة.'}}
+}
+function bank(mode){
+ let p=el('aside','bank noPrint'),h=el('div','bank-head');add(h,el('h3','','بنك الإجراءات'),el('span','count',mode==='adkar'?String(25+state.custom.length):String(28-Object.keys(state.sort).length)));p.append(h);
+ let search=el('input');search.type='search';search.placeholder='ابحث برقم البطاقة أو النص';search.setAttribute('aria-label','البحث في البطاقات');search.value=searchTerm;p.append(search);
+ let list=el('div','bank-list');p.append(list);
+ function fill(){let cards=mode==='adkar'?[...SOURCE.cards.slice(0,25),...state.custom]:SOURCE.cards.filter(c=>!state.sort[c.id]);let q=search.value.trim().toLowerCase();cards=cards.filter(c=>!q||c.text.toLowerCase().includes(q)||labelId(c.id).includes(q)||String(c.id)===q);list.replaceChildren(...cards.map(c=>makeCard(c.id,mode)));if(!cards.length)list.append(el('div','empty',q?'لا توجد نتائج.':'تم استخدام جميع البطاقات.'));updateSelection()}
+ search.oninput=()=>{searchTerm=search.value;fill()};fill();
+ if(mode==='adkar')p.append(actions(btn('+ إضافة إجراء','primary small',customAction)));
+ add(p,el('div','bank-hint',mode==='adkar'?'تبقى البطاقة الأصلية في البنك عند استخدامها في المصفوفة.':'كل بطاقة تُستخدم مرة واحدة. اسحبها أو اضغط عليها ثم اضغط المنطقة.'));return p
+}
+function customAction(){
+ let w=el('div');let input=el('textarea');input.placeholder='اكتبوا الإجراء المقترح';input.maxLength=700;input.setAttribute('aria-label','نص الإجراء الجديد');w.append(input);
+ modal('إضافة إجراء جديد',w,[btn('إلغاء','outline',close),btn('إضافة','primary',()=>{let t=input.value.trim();if(!t){notify('اكتب نص الإجراء.');return}if(state.custom.length>=40){notify('وصلتم إلى الحد الأقصى للإجراءات الإضافية.');return}let id='c'+state.nextCustom++;state.custom.push({id,text:t});selected={id,from:null,mode:'adkar'};close();save();preserveRender()})]);input.focus()
+}
+function noteAction(k,id){
+ let item=getCell(k).find(c=>c.id===id);if(!item)return;
+ let w=el('div');add(w,el('p','muted',getCard(id).text));let t=el('textarea');t.value=item.note;t.placeholder='كيف سيُطبّق هذا الإجراء مع الفئة المستهدفة؟';t.maxLength=700;t.setAttribute('aria-label','ملاحظة التطبيق');w.append(t);
+ modal('ملاحظة على الإجراء',w,[btn('إلغاء','outline',close),btn('حفظ الملاحظة','primary',()=>{item.note=t.value.trim();close();save();preserveRender()})]);t.focus()
+}
+function placedCard(id,note,mode,from,readonly=false){
+ const c=getCard(id);let v=el('div','placed');v.dataset.card=String(id);if(from)v.dataset.from=from;
+ add(v,add(el('div','cardline'),el('span','num',labelId(id)),el('span','',c.text)),note?el('div','notebox',note):null);
+ if(!readonly){let opts=el('div','cardopts');if(mode==='adkar')opts.append(btn(note?'تعديل الملاحظة':'+ ملاحظة','',()=>noteAction(from,String(id))));
+ opts.append(btn('نقل','',()=>{selected={id:String(id),from,mode};updateSelection()}));
+ opts.append(btn('حذف','remove',()=>{if(mode==='adkar')state.matrix[from]=getCell(from).filter(x=>x.id!==String(id));else delete state.sort[id];selected=null;save();preserveRender()}));
+ v.append(opts);dragSource(v,{id:String(id),from,mode});
+ }return v
+}
+function selectionNotice(){
+ let d=el('div','selection');d.id='selection';d.hidden=true;add(d,el('strong','',''),btn('إلغاء الاختيار','textbtn',()=>{selected=null;updateSelection()}));return d
+}
+function matrix(readonly=false){
+ const m=el('div','matrix');add(m,el('div','matrix-head','عنصر ADKAR'),...state.focus.map(f=>el('div','matrix-head',state.groups[f.index]?.name||'الفئة')));
+ stages.forEach((s,i)=>{
+ let st=el('div','stage');add(st,el('b','',s[0]+' — '+s[1]),el('span','english',s[2]),el('p','',s[3]));m.append(st);
+ for(const f of state.focus){const k=cell(f.index,i),items=getCell(k);let zone=el('div',readonly?'summary-cell':'drop'+(items.length?' filled':''));
+ if(!items.length)zone.append(el('div','empty',readonly?'لم يُحدّد إجراء':'أسقط بطاقة هنا'));
+ else for(const it of items)zone.append(placedCard(it.id,it.note,'adkar',k,readonly));
+ if(!readonly)placeTarget(zone,'adkar',k);m.append(zone)}
+ });return m
+}
+function q3(){
+ let wrapper=el('section');let intro=panel();add(intro,el('h2','','ما الإجراءات التي ستساعد كل فئة؟'),el('p','muted','ابدأوا بعمود الفئة الأولى ومرّوا على عناصر ADKAR الخمسة. أعيدوا استخدام البطاقة في عمود الفئة الثانية أو عدّلوا طريقة التطبيق أو اختاروا إجراءً مختلفًا. يمكنكم إضافة إجراء عند وجود فجوة.'));
+ let count=state.focus.reduce((n,f)=>n+stages.filter((_,i)=>getCell(cell(f.index,i)).length).length,0);
+ add(intro,el('div','progress-label','الخانات التي تحتوي على إجراءات: '+count+' من 10'),add(el('div','progress'),progressFill(count/10)));wrapper.append(intro);
+ let work=el('div','workspace');work.append(bank('adkar'));let board=el('div');add(board,selectionNotice(),matrix());work.append(board);wrapper.append(work);
+ add(wrapper,actions(btn('السابق','outline',()=>toStep(2)),btn('عرض خطة الفريق','primary',()=>toStep(4))));return wrapper
+}
+function progressFill(r){let x=el('span');x.style.width=(Math.max(0,Math.min(1,r))*100)+'%';return x}
+function summary(){
+ let wrap=el('div');let p=panel();add(p,el('h2','','مصفوفة التبنّي'),matrix(true));wrap.append(p);
+ let review=panel();add(review,el('h2','','استعدوا للعرض والمناقشة'),el('p','muted','اشرحوا المبادرة والهدف، وسبب اختيار الفئتين، وما تغير في الخطة بينهما.'),
+ field('إجراء يصلح للفئتين',state.discussion.common,'ما الإجراء المشترك؟ ولماذا؟',v=>state.discussion.common=v),
+ field('إجراء اختلف بين الفئتين وسبب الاختلاف',state.discussion.difference,'ما الذي تغير بسبب اختلاف الاحتياج أو العائق؟',v=>state.discussion.difference=v),
+ field('فجوة اكتشفتموها والإجراء المضاف لسدّها (إن وُجدت)',state.discussion.gap,'وضحوا الفجوة وطريقة معالجتها',v=>state.discussion.gap=v));
+ let reasonGrid=el('div','review-grid');for(const f of state.focus){const g=state.groups[f.index];let c=el('div','focus-card');add(c,el('h3','',g.name),el('p','','الاحتياج / العائق: '+g.barrier),el('p','','سبب الاختيار: '+f.reason),el('p','','المطلوب: '+f.behavior));reasonGrid.append(c)}review.insertBefore(reasonGrid,review.children[2]);wrap.append(review);
+ wrap.append(actions(btn('تعديل المصفوفة','outline',()=>toStep(3)),btn('طباعة / حفظ PDF','outline',()=>window.print()),btn('انتقل إلى روافع التغيير','primary',()=>navigate('levers'))));return wrap
+}
+function renderAD(){
+ if(state.initiative===null||state.step===0){initiativeScreen();return}
+ if(state.step>=2&&!validQ1())state.step=1;
+ if(state.step>=3&&!validQ2())state.step=2;
+ let titles=['','تحديد الفئات المتأثرة','اختيار فئتين للتحليل','تطبيق ADKAR','عرض خطة الفريق'];
+ let times=['','10 دقائق','5 دقائق','20 دقيقة قابلة للتمديد','10 دقائق للعرض والمناقشة'];
+ add(app,heading(titles[state.step],null,times[state.step]),initiativeHeader(),stepper(),[null,q1,q2,q3,summary][state.step]())
+}
+function leversBoard(){
+ let root=el('div','lever-groups');[['الروافع المُمكِّنة','Enablers',leverDefs.slice(0,3)],['الروافع الجوهرية','Substantial Levers',leverDefs.slice(3)]].forEach(([name,en,defs],i)=>{
+ let group=el('section','lever-group'+(i?' sub':''));let title=el('h3','',name);title.append(el('small','',en));group.append(title);
+ defs.forEach(l=>{let ids=SOURCE.cards.filter(c=>state.sort[c.id]===l.id);let zone=el('div','lever-zone'+(ids.length?' filled':''));let t=el('div','lever-title');let text=el('div','',l.ar);text.append(el('small','',l.en));add(t,text,el('span','count',String(ids.length)));zone.append(t);
+ if(!ids.length)zone.append(el('div','empty','أسقط البطاقة هنا'));else for(const c of ids)zone.append(placedCard(c.id,'','lever',l.id));
+ placeTarget(zone,'lever',l.id);group.append(zone)});root.append(group)
+ });return root
+}
+function scoring(){
+ const correct=SOURCE.cards.filter(c=>c.key.includes(state.sort[c.id])).length;
+ let p=panel();p.classList.add('result');let score=el('div','scorebar');add(score,el('div','score',correct+' / 28'),add(el('div'),el('h2','','نتيجة التصنيف'),el('div','muted',correct===28?'أحسنتم! جميع البطاقات في مناطق مقبولة.':'راجعوا البطاقات التي تحتاج إلى إعادة تصنيف.')));add(p,score,el('div','note','تُقبل البطاقة 01 ضمن المصداقية أو التواصل. لكل بطاقة أخرى تصنيف واحد معتمد.')); 
+ const detail=el('div');
+ for(const c of SOURCE.cards){const ok=c.key.includes(state.sort[c.id]);let row=el('div','result-row');add(row,el('span','num',labelId(c.id)),el('span','cardtext',c.text),el('span',ok?'mark ok':'mark wrong',ok?'✓ صحيح':'× يحتاج مراجعة'),el('span','pill','اختياركم: '+getLever(state.sort[c.id])?.ar),el('span','pill','الصحيح: '+c.key.map(k=>getLever(k).ar).join(' أو ')));detail.append(row)}
+ p.append(detail);return p
+}
+function model(){
+ let p=panel();p.append(el('h2','','الحل النموذجي'));
+ let grid=el('div','review-grid');for(const l of leverDefs){let box=el('div','focus-card');add(box,el('h3','',l.ar+' — '+l.en),el('p','mini muted',l.desc),el('div','totals',undefined));let line=box.lastChild;for(let c of SOURCE.cards.filter(c=>c.key.includes(l.id)))line.append(el('span','num',labelId(c.id)));grid.append(box)}
+ add(p,grid,el('div','note','البطاقة 01 تُعرض في المنطقتين لأن كلا التصنيفين مقبول.'));
+ const why=el('div','focus-card');add(why,el('h3','','مناقشة البطاقات المتداخلة'));
+ const rationale=[
+ ['01','تواصل أو مصداقية: شرح التغيير إجراء تواصل، وكلمة الإدارة العليا للرد على الشائعات تبني المصداقية.'],
+ ['08','سياسية: إدراج المقترحات في الخطة يعطي الموظفين تأثيراً في القرار.'],
+ ['10','سياسية: التعامل مع اعتراض أصحاب المصلحة ومناقشة البدائل معهم.'],
+ ['16','مصداقية: عرض سابقة الأعمال والمؤهلات يعطي الموظفين أساساً للثقة في جودة الخدمة.'],
+ ['18','سياسية: يمنح الموظفين دوراً مباشراً في الاختيار.'],
+ ['20','تواصل: يعرّف الموظفين بالخدمة.'],
+ ['24','فنية: يضيف وسيلة انتقال يمكن للموظفين استخدامها فعلياً، بينما الإبلاغ عن مواعيدها تواصل، والتدريب على حجزها تدريب، واعتماد ميزانيتها رافعة سياسية.']
+ ];
+ for(const [id,t] of rationale)add(why,add(el('div','result-row'),el('span','num',id),el('span','cardtext',t)));
+ p.append(why);return p
+}
+function planReflection(){
+ let p=panel();add(p,el('h2','','الربط بخطة ADKAR'),el('p','muted','أي نوع كان أقل حضورًا في خطة ADKAR؟ وأي رافعة كان يمكن أن تساعدكم على معالجة عائق ما زال موجودًا في خطتكم؟'));
+ if(validQ2()){
+ const ids=new Set();for(const f of state.focus)for(let i=0;i<5;i++)for(const action of getCell(cell(f.index,i)))ids.add(action.id);
+ const counts=Object.fromEntries(leverDefs.map(l=>[l.id,0]));let ambiguous=0,custom=0;
+ for(let id of ids){const c=getCard(id);if(!c?.key){custom++;continue}if(c.key.length===2){const chosen=state.sort[id];if(c.key.includes(chosen))counts[chosen]++;else ambiguous++}else counts[c.key[0]]++}
+ if(ids.size){let max=Math.max(1,...Object.values(counts));add(p,el('div','mini muted','توزيع الإجراءات الفريدة المستخدمة في المصفوفة بحسب التصنيف المعتمد (تُحسب كل بطاقة مرة واحدة).'));
+ for(const l of leverDefs){let bar=el('div','barfill');bar.style.width=(100*counts[l.id]/max)+'%';add(p,add(el('div','barrow'),el('span','',l.ar),add(el('div','bartrack'),bar),el('strong','',String(counts[l.id]))))}
+ if(ambiguous||custom)p.append(el('p','mini muted',(ambiguous?'البطاقة 01 غير محتسبة لأن اختيارها لم يكن ضمن التصنيفين المقبولين. ':'')+(custom?'إجراءات أضافها الفريق ولم تُصنَّف آليًا: '+custom:'')))
+ }else p.append(el('p','mini muted','لم يتم بعد وضع بطاقات في مصفوفة الفريق.'))
+ }else p.append(el('p','mini muted','يمكنكم الإجابة اعتمادًا على خطة ADKAR التي أعددتموها في غرف العمل.'));
+ add(p,field('ما الرافعة الأقل حضورًا في خطتكم؟',state.reflection.lever,'اختروا نوع الرافعة ووضحوا ملاحظتكم',v=>state.reflection.lever=v),field('ما العائق الذي ما زال موجودًا؟',state.reflection.barrier,'صفوا العائق',v=>state.reflection.barrier=v),field('ما الرافعة والإجراء الذي يمكن أن يساعد؟',state.reflection.action,'اقترحوا إجراءً عمليًا',v=>state.reflection.action=v));return p
+}
+function renderLV(){
+ add(app,heading('تصنيف روافع التغيير','اسحبوا كل بطاقة إلى نوع الرافعة الذي يعبّر عن وظيفتها الأساسية. ضعوا كل بطاقة مرة واحدة. يمكنكم نقل البطاقات بين الأنواع قبل تسليم الإجابة.','12 دقيقة للتصنيف'));
+ if(state.submitted){add(app,scoring(),model(),planReflection(),actions(btn('العودة إلى ADKAR','outline',()=>navigate('adkar')),btn('طباعة / حفظ PDF','outline',()=>window.print()),btn('إعادة التصنيف','primary',()=>confirmModal('إعادة التصنيف؟','ستتم إعادة فتح التصنيف الحالي لتعديله وتسليمه مرة أخرى.',()=>{state.submitted=false;save();render()}))));return}
+ let p=panel();let n=Object.keys(state.sort).length;
+ add(p,el('div','progress-label','تم تصنيف '+n+' من 28 بطاقة'),add(el('div','progress'),progressFill(n/28)));app.append(p);
+ let work=el('div','workspace');work.append(bank('lever'));let b=el('div');add(b,selectionNotice(),leversBoard());work.append(b);app.append(work);
+ let submit=btn('تسليم وعرض الحل النموذجي','primary',()=>{if(Object.keys(state.sort).length!==28){notify('صنّفوا البطاقات الـ28 أولاً.');return}confirmModal('تسليم التصنيف؟','سيتم تثبيت اختياراتكم وعرض نتيجة التصنيف والحل النموذجي.',()=>{state.submitted=true;selected=null;save();render();window.scrollTo(0,0)})});
+ submit.disabled=n!==28;app.append(actions(btn('العودة إلى ADKAR','outline',()=>navigate('adkar')),submit))
+}
+function render(){app.replaceChildren();document.querySelectorAll('[data-page]').forEach(b=>{b.classList.toggle('active',b.dataset.page===state.page);b.setAttribute('aria-current',b.dataset.page===state.page?'page':'false')});if(state.page==='adkar')renderAD();else renderLV();updateSelection();save()}
+render()
+</script>
+</body>
+</html>
